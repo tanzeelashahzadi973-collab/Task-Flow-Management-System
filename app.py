@@ -29,7 +29,7 @@ section[data-testid="stSidebar"]{
 }
 
 section[data-testid="stSidebar"] *{
-    color: white;
+    color: #FFFFFF !important;
 }
 
 /* =========================
@@ -92,6 +92,17 @@ h1{
 
 h2,h3{
     color:#1E3A8A;
+}
+            /* Force text visibility */
+h1, h2, h3, p,
+div[data-testid="metric-container"] label,
+div[data-testid="metric-container"] div {
+    color: #111827 !important;
+    opacity: 1 !important;
+}
+
+div[data-testid="metric-container"] {
+    background: #FFFFFF !important;
 }
 
 </style>
@@ -166,10 +177,11 @@ if menu == "🏠 Dashboard":
     st.caption("Employee Task Monitoring & Performance Dashboard")
     st.markdown("""
     <div style="
-        background: linear-gradient(90deg, #2563EB, #1E40AF);
-        padding:20px;
-        border-radius:15px;
-        color:white;
+    background: linear-gradient(90deg, #2563EB, #1E40AF);
+    padding:20px;
+    border-radius:15px;
+    color:#FFFFFF;
+    opacity:1;
         margin-bottom:20px;
         box-shadow:0 4px 12px rgba(0,0,0,0.15);
     ">
